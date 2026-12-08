@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="520" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">Sonoff Basic R2 – diagrama de blocos (elaborado pelo grupo)</text>
+
+  <!-- AC side -->
+  <rect x="30" y="70" width="170" height="60" rx="6" fill="#fde2e2" stroke="#b33"/>
+  <text x="115" y="96" text-anchor="middle" font-weight="bold">Entrada CA</text>
+  <text x="115" y="116" text-anchor="middle">100–240 V CA, 50/60 Hz</text>
+
+  <rect x="20" y="190" width="200" height="80" rx="6" fill="#fde2e2" stroke="#b33"/>
+  <text x="115" y="215" text-anchor="middle" font-weight="bold">Fonte CA-CC</text>
+  <text x="115" y="235" text-anchor="middle">(na própria placa)</text>
+  <text x="115" y="255" text-anchor="middle">conversor → 5 V (bobina do relé)</text>
+
+  <rect x="30" y="320" width="170" height="60" rx="6" fill="#fff4d6" stroke="#b80"/>
+  <text x="115" y="346" text-anchor="middle" font-weight="bold">Regulador LDO</text>
+  <text x="115" y="366" text-anchor="middle">5 V → 3,3 V</text>
+
+  <!-- SoC -->
+  <rect x="300" y="150" width="280" height="230" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="440" y="178" text-anchor="middle" font-weight="bold" font-size="16">SoC Espressif ESP8285</text>
+  <text x="440" y="202" text-anchor="middle">CPU Tensilica L106 32 bits</text>
+  <text x="440" y="222" text-anchor="middle">80/160 MHz</text>
+  <text x="440" y="246" text-anchor="middle">SRAM (&lt; 75 kB livres) + 1 MB flash</text>
+  <text x="440" y="270" text-anchor="middle">Rádio Wi-Fi 802.11 b/g/n 2,4 GHz</text>
+  <text x="440" y="294" text-anchor="middle">17 GPIO · 2 UART · SPI · ADC 10 bits</text>
+  <text x="440" y="324" text-anchor="middle" font-style="italic">Firmware: SDK Espressif</text>
+  <text x="440" y="344" text-anchor="middle" font-style="italic">(sem SO de propósito geral)</text>
+
+  <!-- Antenna -->
+  <rect x="380" y="60" width="120" height="50" rx="6" fill="#e0f2fe" stroke="#0369a1"/>
+  <text x="440" y="90" text-anchor="middle">Antena PCB</text>
+
+  <!-- right side -->
+  <rect x="680" y="70" width="190" height="60" rx="6" fill="#dcfce7" stroke="#15803d"/>
+  <text x="775" y="96" text-anchor="middle" font-weight="bold">Botão (GPIO0)</text>
+  <text x="775" y="116" text-anchor="middle">liga/desliga + pareamento</text>
+
+  <rect x="680" y="160" width="190" height="60" rx="6" fill="#dcfce7" stroke="#15803d"/>
+  <text x="775" y="186" text-anchor="middle" font-weight="bold">LED de status (GPIO13)</text>
+  <text x="775" y="206" text-anchor="middle">Wi-Fi / pareamento</text>
+
+  <rect x="680" y="250" width="190" height="70" rx="6" fill="#fde2e2" stroke="#b33"/>
+  <text x="775" y="274" text-anchor="middle" font-weight="bold">Driver + relé 10 A</text>
+  <text x="775" y="294" text-anchor="middle">(GPIO12, transistor)</text>
+  <text x="775" y="312" text-anchor="middle">bobina 5 V</text>
+
+  <rect x="680" y="370" width="190" height="60" rx="6" fill="#fde2e2" stroke="#b33"/>
+  <text x="775" y="396" text-anchor="middle" font-weight="bold">Saída CA p/ carga</text>
+  <text x="775" y="416" text-anchor="middle">fase chaveada · máx. 10 A</text>
+
+  <rect x="300" y="420" width="280" height="60" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-dasharray="5,4"/>
+  <text x="440" y="446" text-anchor="middle" font-weight="bold">Furos de serviço (UART)</text>
+  <text x="440" y="466" text-anchor="middle">3V3 · RX · TX · GND · GPIO2</text>
+
+  <!-- arrows -->
+  <line x1="115" y1="130" x2="115" y2="188" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="115" y1="270" x2="115" y2="318" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="200" y1="350" x2="298" y2="320" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="225" y="355" font-size="12">3,3 V</text>
+  <line x1="440" y1="112" x2="440" y2="148" stroke="#333" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="678" y1="100" x2="582" y2="180" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="582" y1="210" x2="678" y2="190" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="582" y1="290" x2="678" y2="285" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="775" y1="320" x2="775" y2="368" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="440" y1="380" x2="440" y2="418" stroke="#333" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="30" y="505" font-size="12" fill="#555">Vermelho = parte ligada à rede elétrica (perigo). GPIO conforme Tasmota; especificações do manual SONOFF e datasheet ESP8285.</text>
+</svg>
